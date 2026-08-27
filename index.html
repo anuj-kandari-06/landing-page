@@ -5,8 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@200;300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
     <link href="css/style.css" rel="stylesheet">
-    <title>Landing page</title>
+
+    <title>Cloin</title>
 </head>
 
 <body>
@@ -51,7 +60,7 @@
                         <div class="icon-circle">
                             <i class="fa-solid fa-bullhorn"></i>
                         </div>
-                        <h2>
+                        <h2 class="font">
                             Get Started Today
                         </h2>
                         <p class="form-description">
@@ -63,16 +72,17 @@
                         <!-- form section start here -->
                         <form>
                             <div class="input-box">
-                                <!-- <i class="fa-regular fa-user"></i> -->
+                                <i class="fa-regular fa-user me-3"></i>
+                                <br>
                                 <input type="text" placeholder="Name">
                             </div>
                             <div class="input-box">
-                                <i class="fa-regular fa-envelope"></i>
+                                <i class="fa-regular fa-envelope me-3"></i><br>
                                 <input type="email" placeholder="Email">
                             </div>
 
                             <div class="input-box">
-                                <i class="fa-solid fa-phone"></i>
+                                <i class="fa-solid fa-phone me-3"></i><br>
                                 <input type="tel" placeholder="Phone Number">
                             </div>
 
@@ -96,11 +106,11 @@
             <div class="row justify-content-center">
                 <div class="col-lg-8">
                     <h2 class="main-heading">
-                        We Always Take Attention to Every Details Within
-                        Work. We Care to Deliver and Craft
-                        <strong>Adaptive <br> Services</strong>
-                        and Solutions to Our Customers to <br>
-                        Achieve and <strong>Satisfy Their Needs.</strong>
+                        <span class="heading-300 font"> We Always Take Attention to Every Details Within
+                            Work. We Care to Deliver and Craft</span>
+                        Adaptive <br> Services
+                        <span class="heading-300 font">and Solutions to Our Customers to <br>
+                            Achieve and Satisfy Their Needs.</span>
                     </h2>
                 </div>
             </div>
@@ -109,92 +119,539 @@
 
             <!-- Four Services -->
             <div class="row text-center services-row">
-               
+
                 <!-- Service 1 -->
-                <div class="col-lg-3 col-md-6 mb-5">
-
+                <div class="col-lg-3 col-md-6 mb-5 hover-icon">
                     <div class="icon-circle">
-                       <i class="fa-solid fa-bullhorn"></i>
-
+                        <i class="fa-solid fa-bullhorn"></i>
                     </div>
-
-                    <h3>Technological Innovation</h3>
-
-                    <p>
-                        Praesent dapibus, tortor neque
-                        egestas augue, eu vulputate
-                        magna eu erat.
+                    <h4 class="fs-4 fw-semibold font">
+                        <a href="#">Technological Innovation</a>
+                    </h4>
+                    <p class="text-secondary mt-3">
+                        Praesent dapibus, tortor neque <br> egestas auguae, eu vulputate <br> magna eu erat.
                     </p>
-
                 </div>
 
-
                 <!-- Service 2 -->
-                <div class="col-lg-3 col-md-6 mb-5">
-
+                <div class="col-lg-3 col-md-6 mb-5 hover-icon">
                     <div class="icon-circle">
                         <i class="fa-regular fa-lightbulb"></i>
                     </div>
-
-                    <h3>Creativity Designs</h3>
-
-                    <p>
-                        Praesent dapibus, tortor neque
-                        egestas augue, eu vulputate
-                        magna eu erat.
+                    <h4 class="fw-semibold font">
+                        <a href="#">Creativity Designs</a>
+                    </h4>
+                    <p class="text-secondary mt-3">
+                        Praesent dapibus, tortor neque <br> egestas auguae, eu vulputate <br> magna eu erat.
                     </p>
-
                 </div>
 
-
                 <!-- Service 3 -->
-                <div class="col-lg-3 col-md-6 mb-5">
-
+                <div class="col-lg-3 col-md-6 mb-5 hover-icon">
                     <div class="icon-circle">
                         <i class="fa-regular fa-message"></i>
                     </div>
-
-                    <h3>Custom Support</h3>
-
-                    <p>
-                        Praesent dapibus, tortor neque
-                        egestas augue, eu vulputate
-                        magna eu erat.
+                    <h4 class="fw-semibold font">
+                        <a href="#">Custom Support</a>
+                    </h4>
+                    <p class="text-secondary mt-3">
+                        Praesent dapibus, tortor neque <br> egestas auguae, eu vulputate <br> magna eu erat.
                     </p>
-
                 </div>
 
-
                 <!-- Service 4 -->
-                <div class="col-lg-3 col-md-6 mb-5">
-
+                <div class="col-lg-3 col-md-6 mb-5 hover-icon">
                     <div class="icon-circle">
                         <i class="fa-regular fa-file-lines"></i>
                     </div>
-
-                    <h3>Project Management</h3>
-
-                    <p>
-                        Praesent dapibus, tortor neque
-                        egestas augue, eu vulputate
-                        magna eu erat.
+                    <h4 class="fw-semibold font">
+                        <a href="#">Project Management</a>
+                    </h4>
+                    <p class="text-secondary mt-3">
+                        Praesent dapibus, tortor neque <br> egestas auguae, eu vulputate <br> magna eu erat.
                     </p>
-
                 </div>
-
             </div>
-
         </div>
-
     </section>
 
     <!-- servics section close here -->
-</body>
 
-</html>
-</body>
+    <!-- our-servics section start here -->
+    <section class="our-servics">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2>
+                        <span class="heading-300 font">Learn How to</span>
+                        Grow Your Audience
+                        <br>
+                        <span class="heading-300 font">and Build an Online Business</span>
+                    </h2>
+                    <p class="mt-3">
+                        This should be used to tell a story and let your users
+                        know a little <br> more about your product or service.
+                        How can you benefit them?
+                    </p>
 
-<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+                    <div class="row  mt-4">
+                        <div class="col-md-6 feature-item">
+                            <div class="d-flex">
+                                <div class="feature-icon">
+                                    <i class="fa-solid fa-sliders me-3"></i>
+                                </div>
+                                <div>
+                                    <h4>Ultimate Tools</h4>
+                                    <p class="text-secondary">
+                                        Praesent dapibus, neque id cursus
+                                        faucibus neque.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 feature-item">
+                            <div class="d-flex">
+                                <div class="feature-icon me-3">
+                                    <i class="fa-solid fa-chart-line"></i>
+                                </div>
+                                <div>
+                                    <h4>Best Analytics</h4>
+                                    <p class="text-secondary">
+                                        Praesent dapibus, neque id cursus
+                                        faucibus neque.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 feature-item">
+                            <div class="d-flex">
+                                <div class="feature-icon me-3">
+                                    <i class="fa-solid fa-chart-pie"></i>
+                                </div>
+                                <div>
+                                    <h4>SEO & Analytics</h4>
+                                    <p class="text-secondary">
+                                        Praesent dapibus, neque id cursus
+                                        faucibus neque.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 feature-item">
+                            <div class="d-flex">
+                                <div class="feature-icon me-3">
+                                    <i class="fa-solid fa-chart-area"></i>
+                                </div>
+                                <div>
+                                    <h4>Creative Solutions</h4>
+                                    <p class="text-secondary">
+                                        Praesent dapibus, neque id cursus
+                                        faucibus neque.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn btn-success get-btn mt-4">
+                        Get Quote
+                    </a>
+                </div>
+                <!-- video section start here -->
+                <div class="col-lg-6">
+                    <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-xl">
+                            <div class="modal-content video-modal">
+
+                                <!-- Close Button -->
+                                <button type="button" class="video-close" data-bs-dismiss="modal" aria-label="Close">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video -->
+                    <video id="myVideo" controls preload="auto" width="100%" poster="images/video-cover-img.webp">
+
+                        <source src="videos/cloin-video.mp4" type="video/mp4">
+
+                        Your browser does not support the video tag.
+                    </video>
+
+                </div>
+                <!-- video section  close here-->
+            </div>
+        </div>
+    </section>
+    <!-- our-servics section start here -->
+
+    <!-- counter section start here-->
+    <section class="bg">
+        <div class="bg-overlay"></div>
+        <div class="container position-relative">
+            <div class="row text-center">
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="counter-box">
+                        <i class="fa-regular fa-copy counter-icon"></i>
+                        <h2 class="counter" data-target="1465">0</h2>
+                        <p>Projects Completed</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="counter-box">
+                        <i class="fa-regular fa-user counter-icon"></i>
+                        <h2 class="counter" data-target="290">0</h2>
+                        <p>Happy Clients</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="counter-box">
+                        <i class="fa-regular fa-comments counter-icon"></i>
+                        <h2 class="counter" data-target="1532">0</h2>
+                        <p>Answered Tickets</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="counter-box">
+                        <i class="fa-regular fa-clock counter-icon"></i>
+                        <h2 class="counter" data-target="27980">0</h2>
+                        <p>Working Hours</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- counter section close here-->
+
+    <!-- box section start here -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="pricing-heading text-center mb-5">
+                <h5 class="font">Get Your Best Preferred and Suitable</h5>
+                <h2 class="heading-300 font">Pricing Plans and Options</h2>
+                <p>
+                    This should be used to tell a story and let your users know a little
+                    <br>
+                    more about your product or service. How can you benefit them?
+                </p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6 pricing_hover">
+                    <div class="pricing-card">
+                        <div class="pricing-icon">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+                        <div class="plan-name font">
+                            STARTER
+                        </div>
+                        <div class="price font">
+                            <span>$</span>249
+                        </div>
+                        <div class="per-month font">
+                            Per Month
+                        </div>
+                        <a href="#" class="pricing-btn font">
+                            Get Started Now
+                        </a>
+
+                        <ul class="features">
+                            <li>
+                                <span>Marketing strategy</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Competitive analysis</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Social media audit</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Monthly management</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Unlimited data transfer</span>
+                                <i class="fa-solid fa-square-xmark"></i>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 pricing_hover">
+                    <div class="pricing-card professional">
+                        <div class="pricing-icon">
+                            <i class="fa-regular fa-flag"></i>
+                        </div>
+                        <div class="plan-name font">
+                            PROFESSIONAL
+                        </div>
+                        <div class="price font">
+                            <span>$</span>499
+                        </div>
+                        <div class="per-month font">
+                            Per Month
+                        </div>
+                        <a href="#" class="pricing-btn font">
+                            Get Started Now
+                        </a>
+                        <ul class="features">
+                            <li>
+                                <span>Marketing strategy</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Competitive analysis</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Social media audit</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Monthly management</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Unlimited data transfer</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 pricing_hover">
+                    <div class="pricing-card">
+                        <div class="pricing-icon">
+                           <i class="fa-solid fa-rocket"></i>
+                        </div>
+                        <div class="plan-name font">
+                            ENTERPRISE
+                        </div>
+                        <div class="price font">
+                            <span>$</span>799
+                        </div>
+                        <div class="per-month font">
+                            Per Month
+                        </div>
+                        <a href="#" class="pricing-btn font">
+                            Get Started Now
+                        </a>
+                        <ul class="features">
+                            <li>
+                                <span>Marketing strategy</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Competitive analysis</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Social media audit</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Monthly management</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                            <li>
+                                <span>Unlimited data transfer</span>
+                                <i class="fa-solid fa-square-check"></i>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- box section close here -->
+
+    <!-- review section start here -->
+    <section class="testimonial-section">
+        <div class="container">
+            <div class="testimonial-heading text-center">
+                <h5 class="font">What Are Our</h5>
+                <h2 class="heading-300 font">Customers Testimonials</h2>
+                <p>This should be used to tell a story and let your users know a little<br>more about your product or
+                    service. How can you benefit them?</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <p>Quisque volutpat condimentum velit.<br>Class aptent taciti sociosqu ad litora<br>torquent per
+                            conubia.</p>
+                        <div class="quote-icon">“</div>
+                    </div>
+                    <div class="customer-info">
+                        <img src="images/review-person.webp" alt="Tom Claysen">
+                        <h4 class="font">Tom Claysen</h4>
+                        <span>UI Designer</span>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <p>Quisque volutpat condimentum velit.<br>Class aptent taciti sociosqu ad litora<br>torquent per
+                            conubia.</p>
+                        <div class="quote-icon">“</div>
+                    </div>
+                    <div class="customer-info">
+                        <img src="images/review-person-2.webp" alt="Michael Smith">
+                        <h4 class="font">Michael Smith</h4>
+                        <span>Backend Developer</span>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <p>Quisque volutpat condimentum velit.<br>Class aptent taciti sociosqu ad litora<br>torquent per
+                            conubia.</p>
+                        <div class="quote-icon">“</div>
+                    </div>
+                    <div class="customer-info">
+                        <img src="images/review-person-3.webp" alt="Matt Nawski">
+                        <h4 class="font">Matt Nawski</h4>
+                        <span>UI Developer</span>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- review section close here -->
+
+    <!-- slider-section start here -->
+    <section class="logo-slider">
+        <div class="container-fluid">
+            <div class="logo-slider-box">
+
+                <div>
+                    <img src="images/slick-img-.webp" alt="Logo">
+                </div>
+
+                <div>
+                    <img src="images/slick-img-2.webp" alt="Logo">
+                </div>
+
+                <div>
+                    <img src="images/slick-img-3.webp" alt="Logo">
+                </div>
+
+                <div>
+                    <img src="images/slick-img-4.webp" alt="Logo">
+                </div>
+
+                <div>
+                    <img src="images/slick-img-5.web.webp" alt="Logo">
+                </div>
+
+                <div>
+                    <img src="images/slick-img-6.webp" alt="Logo">
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- slider section close here -->
+
+    <!-- footer bg-banner section start here -->
+    <section class="banner">
+        <div class="banner-overlay"></div>
+        <div class="container position-relative">
+            <div class=" row align-items-center">
+                <div class="col-md-6 ">
+                    <h2 class="font t-color p-top text-start ms-5">
+                        <span class="heading-300">We Are Waiting</span>
+                        <br>
+                        Let's Get Started Now!
+                    </h2>
+                    <p class=" t-color mt-3 text-start ms-5 ">
+                        We care to deliver adaptive services and solutions to our <br> customers to achieve and
+                        satisfy
+                        their needs.
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-center gap-3 p-top">
+
+                        <a href="#" class="btn btn-success start-btn font">
+                            Let's Start
+                        </a>
+                    </div>
+                    <small class="small-text t-color">
+                        We Hope to Listen
+                        <br>
+                        From You Soon
+                    </small>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- footer bg-banner section start here -->
+
+    <!-- footer section start here -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Copyright -->
+                <div class="col-md-6">
+                    <p class="mb-0 text-center text-secondary">
+                        Copyright © 2020 
+                        <a href="#">Cloin</a>
+                         Rights Reserved.
+                    </p>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="col-md-6">
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+    <!-- footer section close here -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
 
 </html>
