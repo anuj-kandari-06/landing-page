@@ -261,27 +261,53 @@
                     </a>
                 </div>
                 <!-- video section start here -->
-                <div class="col-lg-6">
+                <div class="col-lg-6 m-md-60">
+
+
+                    <!-- Play Button / Video Cover -->
+                    <div class="video-box">
+
+                        <img src="images/video-cover-img.webp" alt="Video Cover">
+
+                        <button type="button" class="play-btn" data-bs-toggle="modal" data-bs-target="#videoModal">
+
+                            <i class="fa-solid fa-play"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- Video Modal -->
                     <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+
                         <div class="modal-dialog modal-dialog-centered modal-xl">
+
                             <div class="modal-content video-modal">
+
+                                <!-- Video INSIDE Modal -->
+                                <video id="myVideo" controls preload="auto"
+                                    poster="images/video-cover-img.webp">
+
+                                    <source src="videos/cloin-video.mp4" type="video/mp4">
+
+                                    Your browser does not support the video tag.
+
+                                </video>
+
 
                                 <!-- Close Button -->
                                 <button type="button" class="video-close" data-bs-dismiss="modal" aria-label="Close">
+
                                     <i class="fa-solid fa-xmark"></i>
+
                                 </button>
 
                             </div>
+
                         </div>
+
                     </div>
-
-                    <!-- Video -->
-                    <video id="myVideo" controls preload="auto" width="100%" poster="images/video-cover-img.webp">
-
-                        <source src="videos/cloin-video.mp4" type="video/mp4">
-
-                        Your browser does not support the video tag.
-                    </video>
 
                 </div>
                 <!-- video section  close here-->
@@ -433,7 +459,7 @@
                 <div class="col-lg-4 col-md-6 pricing_hover">
                     <div class="pricing-card">
                         <div class="pricing-icon">
-                           <i class="fa-solid fa-rocket"></i>
+                            <i class="fa-solid fa-rocket"></i>
                         </div>
                         <div class="plan-name font">
                             ENTERPRISE
@@ -586,21 +612,24 @@
     <section class="banner">
         <div class="banner-overlay"></div>
         <div class="container position-relative">
-            <div class=" row align-items-center">
+            <div class=" row align-items-center d-flex justify-content-center">
                 <div class="col-md-6 ">
-                    <h2 class="font t-color p-top text-start ms-5">
+                    <div class="box-center">
+                    <h2 class="font t-color ms-5">
                         <span class="heading-300">We Are Waiting</span>
                         <br>
                         Let's Get Started Now!
                     </h2>
-                    <p class=" t-color mt-3 text-start ms-5 ">
+                    <p class=" t-color mt-3 ms-5 ">
                         We care to deliver adaptive services and solutions to our <br> customers to achieve and
                         satisfy
                         their needs.
                     </p>
                 </div>
+                </div>
                 <div class="col-md-6">
-                    <div class="d-flex align-items-center gap-3 p-top">
+                    <div class="box-center">
+                    <div class="d-flex align-items-center gap-3 mt-md-50">
 
                         <a href="#" class="btn btn-success start-btn font">
                             Let's Start
@@ -612,6 +641,7 @@
                         From You Soon
                     </small>
 
+                </div>
                 </div>
             </div>
         </div>
@@ -625,15 +655,15 @@
 
                 <!-- Copyright -->
                 <div class="col-md-6">
-                    <p class="mb-0 text-center text-secondary">
-                        Copyright © 2020 
+                    <p class="mb-0 text-secondary Copyright">
+                        Copyright © 2020
                         <a href="#">Cloin</a>
-                         Rights Reserved.
+                        Rights Reserved.
                     </p>
                 </div>
 
                 <!-- Social Icons -->
-                <div class="col-md-6">
+                <div class="col-md-6 text-end">
                     <div class="social-icons">
                         <a href="#"><i class="fa-brands fa-twitter"></i></a>
                         <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
@@ -651,6 +681,44 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
     <script src="js/script.js"></script>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#playBtn").click(function () {
+
+                var video = $("#myVideo")[0];
+
+                video.play();
+
+                $(this).hide();
+
+            });
+
+        });
+
+        $(document).ready(function () {
+
+            $("#playBtn").click(function () {
+
+                var video = $("#myVideo")[0];
+
+                if (video.paused) {
+                    video.play();
+                    $(this).find("i")
+                        .removeClass("fa-play")
+                        .addClass("fa-pause");
+                } else {
+                    video.pause();
+                    $(this).find("i")
+                        .removeClass("fa-pause")
+                        .addClass("fa-play");
+                }
+
+            });
+
+        });
+    </script>
 
 </body>
 
